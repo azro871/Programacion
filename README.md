@@ -74,3 +74,17 @@ Repositorio del modulo de programación de DAW
 |[Ej11T5.java](tema5/Ej11T5.java)|              |
 |[Ej12T5.java](tema5/Ej12T5.java)|              |
 |[Ej13.java](tema5/Ej13.java)    |              |
+
+# Programación
+Repositorio del modulo de programación de DAW
+
+## TEMA 6 - Metodos
+| Ejercicios | Descripcion |
+|------------|-------------|
+|[Ej1T6.java](tema6/Ej1T6.java)|         |
+|[Ej2T6.java](tema6/Ej2T6.java)|         |
+|[Ej3T6.java](tema6/Ej3T6.java)|         |
+|[Ej4T6.java](tema6/Ej4T6.java)|         |
+|[Ej5T6.java](tema6/Ej5T6.java)|         |
+|[Ej6T6.java](tema6/Ej6T6.java)|         |
+|[Ej7T6.java](tema6/Ej7T6.java)|
