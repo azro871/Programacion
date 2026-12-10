@@ -62,3 +62,15 @@ Repositorio del modulo de programación de DAW
 | Ejercicios | Descripcion |
 |------------|-------------|
 |[Cohete.java](tema5/Cohete.java)|              |
+|[Ej2T5.java](tema5/Ej2T5.java) |               |
+|[Ej3T5.java](tema5/Ej3T5.java)]|               |
+|[Ej4T5.java](tema5/Ej4T5.java) |               |
+|[Ej5T5.java](tema5/Ej5T5.java) |               |
+|[Ej6T5.java](tema5/Ej6T5.java) |               |
+|[Ej7T5.java](tema5/Ej7T5.java) |               |
+|[Ej8T5.java](tema5/Ej8T5.java) |               |
+|[Ej9T5.java](tema5/Ej9T5.java) |               |
+|[Ej10T5.java](tema5/Ej10T5.java)|              |
+|[Ej11T5.java](tema5/Ej11T5.java)|              |
+|[Ej12T5.java](tema5/Ej12T5.java)|              |
+|[Ej13.java](tema5/Ej13.java)    |              |
