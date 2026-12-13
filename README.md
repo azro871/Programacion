@@ -88,3 +88,13 @@ Repositorio del modulo de programación de DAW
 |[Ej5T6.java](tema6/Ej5T6.java)|         |
 |[Ej6T6.java](tema6/Ej6T6.java)|         |
 |[Ej7T6.java](tema6/Ej7T6.java)|
+
+
+# Programación
+Repositorio del modulo de programación de DAW
+
+## Proyecto
+|         | Descripcion |
+|[GestorInventario.java](Proyecto/GestorInventario.java) | El proyecto de la primera evaluacion |
+
+
