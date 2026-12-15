@@ -93,6 +93,8 @@ Repositorio del modulo de programación de DAW
 # Programación
 Repositorio del modulo de programación de DAW
 
+LOS EJERCICIOS DEL TEMA 7 ESTAN EN LA CARPETA
+
 ## Proyecto
 |         | Descripcion |
 |[GestorInventario.java](Proyecto/GestorInventario.java) | El proyecto de la primera evaluacion |
